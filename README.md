@@ -76,4 +76,12 @@ flowchart TD
 
 # 메인화면 페이지
 <img width="2559" height="1260" alt="image" src="https://github.com/user-attachments/assets/65b10168-70d3-4400-a708-3a08ef0e34dc" />
+<img width="2559" height="1303" alt="image" src="https://github.com/user-attachments/assets/ce65605e-f73c-4dd1-9cde-f617a5bf6d29" />
+<img width="2559" height="1301" alt="image" src="https://github.com/user-attachments/assets/3e12440a-3ddb-4f05-b7cb-a6368efb43d1" />
+
+# 소비 분석 workflow 실행결과
+<img width="2559" height="1307" alt="image" src="https://github.com/user-attachments/assets/63f70f49-b063-4d44-b58a-d94b52d2aa87" />
+
+
+
 

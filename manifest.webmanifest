@@ -1,0 +1,19 @@
+{
+  "name": "몽글몽글 가계부",
+  "short_name": "몽글 가계부",
+  "description": "포근하게 기록하는 나만의 가계부",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9f3",
+  "theme_color": "#fff7ee",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

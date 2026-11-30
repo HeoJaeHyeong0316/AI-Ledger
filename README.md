@@ -73,3 +73,7 @@ flowchart TD
 
 ## AI 및 도구 활용
 개발 과정에서 AI 도구를 활용해 기능 설계, 코드 검토, 문서 정리 등을 지원받을 수 있습니다. 최종 구현과 테스트 결과를 확인하고, 실제 활용한 도구 및 범위를 발표와 README에 구체적으로 기록합니다.
+
+# 메인화면 페이지
+<img width="2559" height="1260" alt="image" src="https://github.com/user-attachments/assets/65b10168-70d3-4400-a708-3a08ef0e34dc" />
+
